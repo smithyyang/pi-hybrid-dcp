@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "debug": false,
+  "auto": {
+    "enabled": true,
+    "mode": "either",
+    "maxContextTokens": 150000,
+    "maxContextPercent": 0.85,
+    "cooldownMs": 15000,
+    "continueAfterCompact": true,
+    "continuePrompt": "Continue with the current task.",
+    "customInstructions": "Focus on the active task, recent decisions, unfinished work, and what remains to be done.",
+    "checkOnTurnStart": true,
+    "checkOnTurnEnd": true,
+    "checkOnSessionResume": true
+  },
+  "pruning": {
+    "enabled": true,
+    "recentUserTurnsProtect": 8,
+    "deduplicate": true,
+    "replaceLargeOutputs": true,
+    "largeOutputMinChars": 2000,
+    "purgeErrors": true,
+    "purgeErrorAfterUserTurns": 4,
+    "supersedeWrites": true,
+    "protectedTools": ["subagent", "task", "todo"],
+    "protectedFilePatterns": ["**/CHANGELOG.md", "**/*.plan.md"]
+  }
+}

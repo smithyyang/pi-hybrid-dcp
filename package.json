@@ -1,0 +1,25 @@
+{
+  "name": "pi-hybrid-dcp",
+  "version": "0.1.0",
+  "description": "Pi extension for DCP-style context pruning plus auto-compaction with absolute and percentage thresholds.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "compaction",
+    "context",
+    "pruning",
+    "dcp"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
